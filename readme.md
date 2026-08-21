@@ -42,10 +42,10 @@
 [![GROK](https://img.shields.io/badge/Grok-000?logo=grok&logoColor=fff&style=for-the-badge)](https://chatgpt.com/)
 
 ## Programs
-[![OBSIDIAN](https://img.shields.io/badge/Obsidian-7C3AED?logo=obsidian&logoColor=fff&style=for-the-badge)](https://code.visualstudio.com/)
+[![OBSIDIAN](https://img.shields.io/badge/Obsidian-7C3AED?logo=obsidian&logoColor=fff&style=for-the-badge)](https://obsidian.md)
 [![AFFINITY](https://img.shields.io/badge/Affinity-96d969?style=for-the-badge)](https://www.affinity.studio)
-[![RHINOCEROS](https://img.shields.io/badge/Rhinoceros-000?logo=rhinoceros&logoColor=fff&style=for-the-badge)](https://www.rhino3d.com/en/)
-[![VSC](https://img.shields.io/badge/Visual%20Studio%20Code-007ACC?logo=visualstudiocode&logoColor=fff&style=for-the-badge)](https://code.visualstudio.com/)
+[![RHINOCEROS](https://img.shields.io/badge/Rhinoceros-000?logo=rhinoceros&logoColor=fff&style=for-the-badge)](https://www.rhino3d.com)
+[![VSC](https://img.shields.io/badge/Visual%20Studio%20Code-007ACC?logo=visualstudiocode&logoColor=fff&style=for-the-badge)](https://code.visualstudio.com)
 [![ADOBE](https://img.shields.io/badge/Adobe-d40f01?style=for-the-badge)](https://www.adobe.com)
 
 ## Languages
