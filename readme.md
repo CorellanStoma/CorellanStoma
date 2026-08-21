@@ -38,8 +38,8 @@
 [![DEEPL](https://img.shields.io/badge/DeepL-0F2B46?logo=deepl&logoColor=fff&style=for-the-badge)](https://www.deepl.com/de/translator)
 [![CLAUDE](https://img.shields.io/badge/Claude-D97757?logo=claude&logoColor=fff&style=for-the-badge)](https://claude.ai)
 [![GEMINI](https://img.shields.io/badge/Gemini-8E75B2?logo=googlegemini&logoColor=fff&style=for-the-badge)](https://gemini.google.com)
-[![CHATGPT](https://img.shields.io/badge/DeepL-000?logo=chatgpt&logoColor=fff&style=for-the-badge)](https://chatgpt.com/)
-[![GROK](https://img.shields.io/badge/Grok-000?logo=chatgpt&logoColor=fff&style=for-the-badge)](https://chatgpt.com/)
+[![CHATGPT](https://img.shields.io/badge/ChatGPT-000?logo=chatgpt&logoColor=fff&style=for-the-badge)](https://chatgpt.com/)
+[![GROK](https://img.shields.io/badge/Grok-000?logo=grok&logoColor=fff&style=for-the-badge)](https://chatgpt.com/)
 
 ## Programs
 [![OBSIDIAN](https://img.shields.io/badge/Obsidian-7C3AED?logo=obsidian&logoColor=fff&style=for-the-badge)](https://code.visualstudio.com/)
